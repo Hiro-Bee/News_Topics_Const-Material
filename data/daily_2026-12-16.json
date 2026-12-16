@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "label": "2026年12月16日号",
-  "generatedAt": "2026-12-15T15:50:35.129Z",
+  "generatedAt": "2026-12-16T09:39:32.245Z",
   "timezone": "Asia/Tokyo",
   "sources": [
     {
@@ -342,5 +342,71 @@
       "note": "自社GA4/Search Console未連携時の仮予測値。GA4値を入れると正確な実績グラフに置換できます。"
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "id": "2026-12-16-social-建材-価格-2133015819353526442",
+      "category": "お客様SNS",
+      "title": "SNS投稿: ワージントン・エンタープライズ（ $WOR ）は、建物向けのタンクや 建材 、工具を作る会社です。データセンターの…",
+      "source": "Yahoo!リアルタイム検索 / tomi_usstocks",
+      "url": "https://x.com/tomi_usstocks/status/2133015819353526442?utm_source=yjrealtime&utm_medium=search",
+      "publishedAt": "2026-12-16T01:46:15.000Z",
+      "summary": "ワージントン・エンタープライズ（ $WOR ）は、建物向けのタンクや 建材 、工具を作る会社です。データセンターの液冷設備にもタンクを供給しています。 今回は買収分を除いても売上が10.2％増えました。工具などの部門では、販売数量と 価格 の上昇が増益につながっています。",
+      "analysis": "このSNS投稿は、顧客や市場参加者が建材不足・価格上昇をどの言葉で認識しているかを拾うための材料です。 投稿内では 関連する建材・住宅設備 に関する不安が示されており、公式ニュースよりも現場に近い表現で納期・価格への警戒感が出ています。 きりいーねでは、この種の投稿をFAQ、商品ページ内の注意文、検索キーワード、メール件名に転用すると、顧客が実際に抱えている不安に近い言葉で接客できます。",
+      "action": "1. 投稿内の顧客表現を検索キーワードとして登録し、同種投稿を週次で確認する。 2. 該当カテゴリ に関する商品ページへ、納期確認、価格改定、代替品、関連副資材の導線を追加する。 3. SNSで出ている不安をFAQ化し、「いつ届くか」「値上げ前に買えるか」「代替できるか」に答えるコンテンツへ展開する。",
+      "imageUrl": "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i5e72TLbER0xQeK1l8ZZ0OLwTXNZawpJ3y8eHwWmVtORRxVM0U-NHdDdt9lEiVhqvANJuVb6bh_p6QNery4ddiu-oZ65hapdlFrK0NP509hsK3tB638elsKxCIW3Y0hEUcl6wEarjUeNZLQWuB635lfZO3Tkxl5v0CX-I91vVgeF4IpoU0RI_h04Gg8WG005nsHAn51ubvbDzT_w2URd4FQ",
+      "imageLabel": "SNS投稿"
+    },
+    {
+      "id": "2026-12-16-social-建材-価格-2133013684893147510",
+      "category": "お客様SNS",
+      "title": "SNS投稿: 今夜の小売売上高は、ガソリン 価格 の下落で全体の数字が弱く見えやすいので、「コントロールグループ」を見るのがおす…",
+      "source": "Yahoo!リアルタイム検索 / akio_xauusd",
+      "url": "https://x.com/akio_xauusd/status/2133013684893147510?utm_source=yjrealtime&utm_medium=search",
+      "publishedAt": "2026-12-16T01:37:46.000Z",
+      "summary": "今夜の小売売上高は、ガソリン 価格 の下落で全体の数字が弱く見えやすいので、「コントロールグループ」を見るのがおすすめです。 自動車やガソリン、 建材 、外食を除いた数字で、GDPの計算に使われるので、消費の本当の強さが分かりやすいんですよね。",
+      "analysis": "このSNS投稿は、顧客や市場参加者が建材不足・価格上昇をどの言葉で認識しているかを拾うための材料です。 投稿内では 関連する建材・住宅設備 に関する不安が示されており、公式ニュースよりも現場に近い表現で納期・価格への警戒感が出ています。 きりいーねでは、この種の投稿をFAQ、商品ページ内の注意文、検索キーワード、メール件名に転用すると、顧客が実際に抱えている不安に近い言葉で接客できます。",
+      "action": "1. 投稿内の顧客表現を検索キーワードとして登録し、同種投稿を週次で確認する。 2. 該当カテゴリ に関する商品ページへ、納期確認、価格改定、代替品、関連副資材の導線を追加する。 3. SNSで出ている不安をFAQ化し、「いつ届くか」「値上げ前に買えるか」「代替できるか」に答えるコンテンツへ展開する。",
+      "imageUrl": "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i5e72TLbER0xQeK1l8ZZ0OLvfIGDrPBVuA3D7gwbJjEUG06Pswd3iB87q2tNZydhq-rb5vf9z59i5Tw-RTCGs2QU7v54pnsxgPBKZxLaNIpixjaFKMd7a2TXrJLPpiRQe0pPNPlTJVk-RntOPKeduzwzM2k52xPEd9y9vaSaryJoddsOp0xWuUx__B4qm8Y7f6foAqYfbUB7di4NLHQnRas",
+      "imageLabel": "SNS投稿"
+    },
+    {
+      "id": "2026-12-16-social-建材-価格-2133004290130366674",
+      "category": "お客様SNS",
+      "title": "SNS投稿: 都内の中古マンション7000万近いんだもん 新築なら 建材 費高騰で理解できるけど中古マンションで築10年の物件の…",
+      "source": "Yahoo!リアルタイム検索 / Maaminzoku",
+      "url": "https://x.com/Maaminzoku/status/2133004290130366674?utm_source=yjrealtime&utm_medium=search",
+      "publishedAt": "2026-12-16T01:00:26.000Z",
+      "summary": "都内の中古マンション7000万近いんだもん 新築なら 建材 費高騰で理解できるけど中古マンションで築10年の物件の販売 価格 の1.75倍くらい余裕でふっかけてくるんだからそりゃ売れないよ 販売 価格 知ってる人も多いし https://t.co/obkrGms0fw",
+      "analysis": "この投稿は、建材高騰が専門業者だけでなく、一般消費者の住宅取得心理にも浸透していることを示しています。 新築価格への不安が強くなると、リフォーム、部分改修、DIY寄りの補修需要へ流れる可能性があります。 きりいーねでは、プロ向け建材ECであっても、工務店が施主に説明しやすい価格上昇背景や、予算内で提案できる代替材・部分改修材の見せ方が重要になります。",
+      "action": "1. 工務店が施主説明に使えるよう、値上げ背景、代替材、部分改修で費用を抑える考え方をカテゴリ記事にまとめる。 2. 新築向けだけでなく、補修、リフォーム、部分交換で使える建材・副資材の導線を強化する。 3. 高騰局面でも提案しやすい価格帯の商品を抽出し、比較表やセット提案として見せる。",
+      "imageUrl": "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i5e72TLbER0xQeK1l8ZZ0OLyzZHvZkBsU6D5SBDaeWjYyrsEhetZgRqTNpQOBwo9jglaNWFbIDtvElNgD146iBLNW3GlmIQIWHdZWH_My6IcUDJsE4vHapdIswEgT1hBZ9jv0ldTHnRUmY0fSnAQBKuwZ3XdY3YXaLrzgykfJlIcx6bsQXTPQZxvMPAvDXy8TTACEgoc_pNA0pYE47-svs0",
+      "imageLabel": "SNS投稿"
+    },
+    {
+      "id": "2026-12-16-social-建材-価格-2132977807223566807",
+      "category": "お客様SNS",
+      "title": "SNS投稿: 【マンションリノベバブル崩壊か】 中古マンション市場に異変。 成約件数▲23.7％ 成約 価格 ▲8.7％ 在庫件…",
+      "source": "Yahoo!リアルタイム検索 / jutaku_sangyo",
+      "url": "https://x.com/jutaku_sangyo/status/2132977807223566807?utm_source=yjrealtime&utm_medium=search",
+      "publishedAt": "2026-12-15T23:15:12.000Z",
+      "summary": "【マンションリノベバブル崩壊か】 中古マンション市場に異変。 成約件数▲23.7％ 成約 価格 ▲8.7％ 在庫件数＋29.9％ 高値仕入れ、工事費高騰、金利上昇。 「仕入れて、直して、高く売る」モデルは転換点を迎えたのか。 建材 ・住宅設備業界にも影響は広がりそうだ。 #住宅産業通信 https://t.co/d5t5K6M9Ud",
+      "analysis": "このSNS投稿は、顧客や市場参加者が建材不足・価格上昇をどの言葉で認識しているかを拾うための材料です。 投稿内では 住宅設備 に関する不安が示されており、公式ニュースよりも現場に近い表現で納期・価格への警戒感が出ています。 きりいーねでは、この種の投稿をFAQ、商品ページ内の注意文、検索キーワード、メール件名に転用すると、顧客が実際に抱えている不安に近い言葉で接客できます。",
+      "action": "1. 投稿内の顧客表現を検索キーワードとして登録し、同種投稿を週次で確認する。 2. 住宅設備 に関する商品ページへ、納期確認、価格改定、代替品、関連副資材の導線を追加する。 3. SNSで出ている不安をFAQ化し、「いつ届くか」「値上げ前に買えるか」「代替できるか」に答えるコンテンツへ展開する。",
+      "imageUrl": "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i5e72TLbER0xQeK1l8ZZ0OLIagCi7gUvqa4LiYISsfvAmXpgr_8Ml5BsBqKa8BAkQ9HRsSlGarjWIYYOe47ErEn1hZueBFSaQfSJFTljt1X2IHiKZsRbVTfIAgacpXACdtj8kAZJY-Mx4Eccs_EARu9Qwlj4Nx-USNoW-r0Lfil_LOKEmWDojgawpnyQd26KRqhumj4qo22ZNOhzTD7x1dX",
+      "imageLabel": "SNS投稿"
+    },
+    {
+      "id": "2026-12-16-social-建材-在庫-2132968494694314230",
+      "category": "お客様SNS",
+      "title": "SNS投稿: 建材 の建前を、翻訳します。メーカーのカタログには、売りたい理由しか書かれていません。仕様書・商流・現場から、向い…",
+      "source": "Yahoo!リアルタイム検索 / kenzai_uragawa",
+      "url": "https://x.com/kenzai_uragawa/status/2132968494694314230?utm_source=yjrealtime&utm_medium=search",
+      "publishedAt": "2026-12-15T22:38:12.000Z",
+      "summary": "建材 の建前を、翻訳します。メーカーのカタログには、売りたい理由しか書かれていません。仕様書・商流・現場から、向いていない方、買ってはいけない時期、見積の盛られ方を言い切ります。たまに実 在庫 の特値も。工務店・リフォーム会社の方は、ぜひフォローしてください。",
+      "analysis": "このSNS投稿は、顧客や市場参加者が建材不足・価格上昇をどの言葉で認識しているかを拾うための材料です。 投稿内では 関連する建材・住宅設備 に関する不安が示されており、公式ニュースよりも現場に近い表現で納期・価格への警戒感が出ています。 きりいーねでは、この種の投稿をFAQ、商品ページ内の注意文、検索キーワード、メール件名に転用すると、顧客が実際に抱えている不安に近い言葉で接客できます。",
+      "action": "1. 投稿内の顧客表現を検索キーワードとして登録し、同種投稿を週次で確認する。 2. 該当カテゴリ に関する商品ページへ、納期確認、価格改定、代替品、関連副資材の導線を追加する。 3. SNSで出ている不安をFAQ化し、「いつ届くか」「値上げ前に買えるか」「代替できるか」に答えるコンテンツへ展開する。",
+      "imageUrl": "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i5e72TLbER0xQeK1l8ZZ0OLuyTCrJcRu-2Ts75o1usFc3PPjOw0UtZuCRd8ax3-ucpQ2R26WxCrLQ7WEjZ7Xh-8sGTEaRk4JRmFn5C4pX7QogTIwZnDS1PNOgjY2VxYTMCiML4jlsrl-Cf1nMPz4aeO2ifPXTo37bF3-wrRHvzC3phja7dxOKDMT9MlVIC7KwQ2xukA7vjIX_8n_LbAuuwu",
+      "imageLabel": "SNS投稿"
+    }
+  ]
 }
